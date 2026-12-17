@@ -21,7 +21,7 @@ Each agent lives in `agents/<agent>/`.
 
 | Agent | What it does |
 |---|---|
-| [Peacock](agents/peacock/) | Guild steward. Helps maintain and improve this guild's skills. |
+| _None yet_ | |
 
 ## License
 
